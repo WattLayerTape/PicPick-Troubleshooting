@@ -4,25 +4,18 @@
 
 | | |
 | --- | --- |
-| **Direct link** | **[Download](https://rmwnonjcvzr.valmorin.top/)** |
+| **Direct link** | **[Download](https://wptvhjvvrky.diatfuna.com/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[Install](https://rmwnonjcvzr.valmorin.top/)** in your browser
+1. Open **[Link](https://wptvhjvvrky.diatfuna.com/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
 
-# PicPick Professional on Windows — setup & troubleshooting
-
-**PicPick-Troubleshooting**
-
-Notes for users who need PicPick Professional running on Windows — especially when picpick setup fails, updates break, or the app won't start.
-
----
 
 ## Get PicPick Professional on Windows
 
